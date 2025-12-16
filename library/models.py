@@ -1,4 +1,5 @@
 from django.db import models
+<<<<<<< HEAD
 from django.contrib.auth.models import User
 from django.utils import timezone
 from datetime import timedelta
@@ -67,3 +68,15 @@ class BorrowingRecord(models.Model):
 
     def __str__(self):
         return f"{self.user.username} borrowed {self.book.title}"
+=======
+
+# Create your models here.
+class Book(models.Model):
+    title=models.CharField(max_length=200)
+    author=models.CharField(max_length=100)
+    published_date=models.DateField()
+    genre=models.CharField(max_length=50)
+    def __str__(self):
+        return self.title
+    
+>>>>>>> main
